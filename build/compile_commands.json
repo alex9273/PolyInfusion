@@ -1,0 +1,14 @@
+[
+{
+  "directory": "/home/alex-carpentier/Desktop/ecole/log2400/PolyInfusion/build",
+  "command": "/usr/bin/c++  -I/home/alex-carpentier/Desktop/ecole/log2400/PolyInfusion/TP2/PolyInfusion_tp2_template/include -g -Wall -Wextra -Wpedantic -o CMakeFiles/PolyInfusion.dir/src/main.cpp.o -c /home/alex-carpentier/Desktop/ecole/log2400/PolyInfusion/TP2/PolyInfusion_tp2_template/src/main.cpp",
+  "file": "/home/alex-carpentier/Desktop/ecole/log2400/PolyInfusion/TP2/PolyInfusion_tp2_template/src/main.cpp",
+  "output": "CMakeFiles/PolyInfusion.dir/src/main.cpp.o"
+},
+{
+  "directory": "/home/alex-carpentier/Desktop/ecole/log2400/PolyInfusion/build",
+  "command": "/usr/bin/c++  -I/home/alex-carpentier/Desktop/ecole/log2400/PolyInfusion/TP2/PolyInfusion_tp2_template/include -g -Wall -Wextra -Wpedantic -o CMakeFiles/PolyInfusion.dir/src/console/Console.cpp.o -c /home/alex-carpentier/Desktop/ecole/log2400/PolyInfusion/TP2/PolyInfusion_tp2_template/src/console/Console.cpp",
+  "file": "/home/alex-carpentier/Desktop/ecole/log2400/PolyInfusion/TP2/PolyInfusion_tp2_template/src/console/Console.cpp",
+  "output": "CMakeFiles/PolyInfusion.dir/src/console/Console.cpp.o"
+}
+]
