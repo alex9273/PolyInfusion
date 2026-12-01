@@ -4,7 +4,6 @@ namespace polyinfusion {
 
 class ICommande;
 
-// Parcourt les commandes élémentaires dans leur ordre d’exécution.
 class IIterateurCommandes {
 public:
     virtual ~IIterateurCommandes() = default;
@@ -12,4 +11,4 @@ public:
     virtual const ICommande& suivant() = 0;
 };
 
-} // namespace polyinfusion
+}

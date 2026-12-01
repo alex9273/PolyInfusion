@@ -55,8 +55,6 @@ std::string Routine::decrire() const
 
 std::unique_ptr<IIterateurCommandes> Routine::creerIterateur() const
 {
-    // Chaque enfant fournit ses propres commandes élémentaires : la routine n’a
-    // pas à distinguer une commande élémentaire d’une sous-routine.
     std::vector<const ICommande*> elementaires;
     for (const auto& commande : commandes_) {
         auto iterateur = commande->creerIterateur();
@@ -67,4 +65,4 @@ std::unique_ptr<IIterateurCommandes> Routine::creerIterateur() const
     return std::make_unique<IterateurCommandesElementaires>(std::move(elementaires));
 }
 
-} // namespace polyinfusion
+}

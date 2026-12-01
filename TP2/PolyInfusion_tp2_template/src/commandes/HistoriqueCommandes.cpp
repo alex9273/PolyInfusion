@@ -35,4 +35,4 @@ bool HistoriqueCommandes::retablir()
     return true;
 }
 
-} // namespace polyinfusion
+}

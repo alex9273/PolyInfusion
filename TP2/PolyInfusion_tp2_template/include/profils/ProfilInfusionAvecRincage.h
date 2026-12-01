@@ -5,8 +5,6 @@
 
 namespace polyinfusion {
 
-// Infusion avec rinçage : rincer les feuilles avec de l’eau chaude jetée,
-// puis infuser ces mêmes feuilles (dosées une seule fois) et servir.
 class ProfilInfusionAvecRincage : public IProfilInfusion {
 public:
     ProfilInfusionAvecRincage(TypeThe type, double quantiteThe, double volumeEau, double volumeRincage,
@@ -25,4 +23,4 @@ private:
     double dureeInfusion_;
 };
 
-} // namespace polyinfusion
+}

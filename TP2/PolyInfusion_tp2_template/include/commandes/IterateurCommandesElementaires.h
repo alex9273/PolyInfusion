@@ -7,8 +7,6 @@
 
 namespace polyinfusion {
 
-// Itère sur une liste aplatie de commandes élémentaires, sans exposer la
-// structure (routines et sous-routines) dont elles proviennent.
 class IterateurCommandesElementaires : public IIterateurCommandes {
 public:
     explicit IterateurCommandesElementaires(std::vector<const ICommande*> commandes);
@@ -21,4 +19,4 @@ private:
     std::size_t position_ = 0;
 };
 
-} // namespace polyinfusion
+}

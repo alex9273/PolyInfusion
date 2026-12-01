@@ -13,4 +13,4 @@ inline constexpr std::array<TypeThe, 3> TOUS_LES_THES{TypeThe::VERT, TypeThe::NO
 std::string nomThe(TypeThe type);
 std::optional<TypeThe> theDepuisNom(const std::string& nom);
 
-} // namespace polyinfusion
+}

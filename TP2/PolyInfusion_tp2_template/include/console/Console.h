@@ -4,8 +4,6 @@
 
 namespace console {
 
-// Une instruction console est une donnée issue de la saisie utilisateur.
-// Elle ne constitue pas une implémentation du patron Commande.
 enum class TypeInstruction {
     Vide, Selection, Infuser, Reserves, RemplirEau, RemplirThe,
     Notifications, Portions, Configuration, Routine, Apercu, Annuler, Retablir,
@@ -17,7 +15,7 @@ struct Instruction {
     std::string the;
     double quantite = 0.0;
     int portions = 0;
-    std::string nom; // nom de routine
+    std::string nom;
     bool notificationsActives = false;
     std::string erreur;
 };
@@ -25,4 +23,4 @@ struct Instruction {
 Instruction analyser(const std::string& ligne);
 void afficherAide();
 
-} // namespace console
+}

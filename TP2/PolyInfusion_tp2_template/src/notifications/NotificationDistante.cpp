@@ -11,4 +11,4 @@ void NotificationDistante::mettreAJour(const EvenementReserve& evenement)
     std::cout << "[Notification distante] " << evenement.decrire() << '\n';
 }
 
-} // namespace polyinfusion
+}

@@ -9,7 +9,6 @@ namespace polyinfusion {
 
 class ConfigurationInfusion;
 
-// Commande élémentaire : sélectionner un thé.
 class CommandeSelection : public ICommande {
 public:
     CommandeSelection(ConfigurationInfusion& configuration, TypeThe nouveauThe);
@@ -22,7 +21,6 @@ public:
     std::unique_ptr<IIterateurCommandes> creerIterateur() const override;
 
 private:
-    // Mémorise le réglage courant pour l’annulation, puis applique le nouveau.
     void appliquer();
 
     ConfigurationInfusion& configuration_;
@@ -30,4 +28,4 @@ private:
     std::optional<TypeThe> ancienThe_;
 };
 
-} // namespace polyinfusion
+}

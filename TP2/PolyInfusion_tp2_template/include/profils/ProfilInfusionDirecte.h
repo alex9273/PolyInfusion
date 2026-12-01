@@ -5,7 +5,6 @@
 
 namespace polyinfusion {
 
-// Infusion directe : chauffer l’eau, infuser les feuilles, servir.
 class ProfilInfusionDirecte : public IProfilInfusion {
 public:
     ProfilInfusionDirecte(TypeThe type, double quantiteThe, double volumeEau,
@@ -23,4 +22,4 @@ private:
     double dureeInfusion_;
 };
 
-} // namespace polyinfusion
+}

@@ -23,4 +23,4 @@ const ICommande& IterateurCommandesElementaires::suivant()
     return *commandes_[position_++];
 }
 
-} // namespace polyinfusion
+}

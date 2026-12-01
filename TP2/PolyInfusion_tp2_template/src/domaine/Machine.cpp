@@ -9,7 +9,7 @@ constexpr double THE_INITIAL_G = 20.0;
 constexpr double SEUIL_EAU_ML = 500.0;
 constexpr double SEUIL_THE_G = 10.0;
 
-} // namespace
+}
 
 Machine::Machine(const IFabriqueComposants& fabrique)
     : nomModele_(fabrique.getNomModele()),
@@ -27,4 +27,4 @@ ISystemeChauffage& Machine::getChauffage() const { return *chauffage_; }
 IDistributeurThe& Machine::getDistributeurThe() const { return *distributeurThe_; }
 IDistributeurEau& Machine::getDistributeurEau() const { return *distributeurEau_; }
 
-} // namespace polyinfusion
+}

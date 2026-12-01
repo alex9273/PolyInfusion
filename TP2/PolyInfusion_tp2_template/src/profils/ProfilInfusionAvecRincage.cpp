@@ -33,18 +33,16 @@ void ProfilInfusionAvecRincage::preparerPortion(Machine& machine) const
     IDistributeurEau& eau = machine.getDistributeurEau();
     IDistributeurThe& the = machine.getDistributeurThe();
 
-    // Phase de rinçage.
     chauffage.chauffer(temperatureCible_, "Chauffage de l’eau de rinçage");
     eau.distribuer(volumeRincage_);
     the.doser(type_, quantiteThe_);
     the.rincerFeuilles();
     eau.evacuerEauRincage();
 
-    // Phase d’infusion, avec les feuilles conservées après le rinçage.
     chauffage.chauffer(temperatureCible_, "Chauffage de l’eau de préparation");
     eau.distribuer(volumeEau_);
     the.infuser(dureeInfusion_);
     eau.servir(volumeEau_);
 }
 
-} // namespace polyinfusion
+}

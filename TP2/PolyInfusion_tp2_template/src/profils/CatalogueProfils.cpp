@@ -33,4 +33,4 @@ const IProfilInfusion& CatalogueProfils::obtenir(TypeThe type) const
     return *it->second;
 }
 
-} // namespace polyinfusion
+}

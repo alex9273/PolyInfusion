@@ -42,4 +42,4 @@ double BesoinsReserves::getThe(TypeThe type) const
     return it == thes_.end() ? 0.0 : it->second;
 }
 
-} // namespace polyinfusion
+}

@@ -6,7 +6,6 @@ namespace polyinfusion {
 
 class Reserves;
 
-// Distributeur d’eau du modèle Pro : utilise la quantité exacte prévue par le profil.
 class DistributeurEauPro : public IDistributeurEau {
 public:
     explicit DistributeurEauPro(Reserves& reserves);
@@ -21,4 +20,4 @@ private:
     Reserves& reserves_;
 };
 
-} // namespace polyinfusion
+}

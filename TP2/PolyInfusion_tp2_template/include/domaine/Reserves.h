@@ -12,7 +12,6 @@ namespace polyinfusion {
 class EvenementReserve;
 class IObservateurReserves;
 
-// Sujet observé : notifie ses observateurs dès qu’une réserve franchit son seuil.
 class Reserves {
 public:
     Reserves(double eauInitiale, double theInitial, double seuilEau, double seuilThe);
@@ -41,4 +40,4 @@ private:
     std::vector<IObservateurReserves*> observateurs_;
 };
 
-} // namespace polyinfusion
+}

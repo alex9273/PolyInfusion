@@ -4,7 +4,6 @@
 
 namespace polyinfusion {
 
-// Chauffage du modèle Pro : 10 °C par seconde à partir de 20 °C.
 class SystemeChauffagePro : public ISystemeChauffage {
 public:
     void chauffer(double temperatureCible, const std::string& etape) override;
@@ -14,4 +13,4 @@ private:
     static constexpr double DEGRES_PAR_SECONDE = 10.0;
 };
 
-} // namespace polyinfusion
+}

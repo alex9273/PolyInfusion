@@ -13,7 +13,6 @@ ConsolePolyInfusion::~ConsolePolyInfusion() = default;
 
 std::unique_ptr<IFabriqueComposants> ConsolePolyInfusion::creerFabrique(const std::string& modele)
 {
-    // Seul endroit qui connaît les modèles concrets.
     if (modele == "compact") {
         return std::make_unique<FabriqueCompact>();
     }
@@ -102,4 +101,4 @@ void ConsolePolyInfusion::afficherMessage(const std::string& message) const
     std::cout << message << '\n';
 }
 
-} // namespace polyinfusion
+}

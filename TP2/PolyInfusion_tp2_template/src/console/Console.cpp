@@ -23,7 +23,6 @@ console::Instruction invalide(const std::string& message)
 
 bool lireQuantite(const std::string& texte, double& quantite)
 {
-    // Le point est le séparateur décimal, indépendamment de la langue du système.
     std::istringstream entree(texte);
     entree.imbue(std::locale::classic());
     if (!(entree >> quantite)) {
@@ -42,7 +41,7 @@ bool lirePortions(const std::string& texte, int& portions)
     return portions > 0;
 }
 
-} // namespace
+}
 
 namespace console {
 
@@ -130,4 +129,4 @@ void afficherAide()
         << "q : quitter l’application.\n";
 }
 
-} // namespace console
+}

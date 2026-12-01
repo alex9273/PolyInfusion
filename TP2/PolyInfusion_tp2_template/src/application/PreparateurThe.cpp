@@ -19,7 +19,7 @@ void afficherRefus(const std::string& ressource, double requise, double disponib
               << "Aucune consommation effectuée.\n";
 }
 
-} // namespace
+}
 
 PreparateurThe::PreparateurThe(Machine& machine) : machine_(machine) {}
 
@@ -58,4 +58,4 @@ void PreparateurThe::signalerReservesInsuffisantes(const BesoinsReserves& besoin
     }
 }
 
-} // namespace polyinfusion
+}

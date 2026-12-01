@@ -11,4 +11,4 @@ void AlerteEcran::mettreAJour(const EvenementReserve& evenement)
     std::cout << "[Écran] " << evenement.decrire() << '\n';
 }
 
-} // namespace polyinfusion
+}

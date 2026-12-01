@@ -16,8 +16,6 @@ namespace polyinfusion {
 
 class IFabriqueComposants;
 
-// Point d’entrée des opérations métier : délègue à la machine, aux profils,
-// au préparateur et à l’historique des commandes.
 class ControleurPolyInfusion {
 public:
     explicit ControleurPolyInfusion(const IFabriqueComposants& fabrique);
@@ -41,7 +39,6 @@ public:
     void retablir();
 
 private:
-    // Les observateurs sont déclarés avant la machine pour lui survivre.
     AlerteEcran alerteEcran_;
     NotificationDistante notificationDistante_;
     Machine machine_;
@@ -52,4 +49,4 @@ private:
     PreparateurThe preparateur_;
 };
 
-} // namespace polyinfusion
+}

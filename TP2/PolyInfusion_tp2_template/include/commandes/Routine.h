@@ -8,8 +8,6 @@
 
 namespace polyinfusion {
 
-// Composite : regroupe des commandes (élémentaires ou routines) exécutées comme
-// une seule opération.
 class Routine : public ICommande {
 public:
     explicit Routine(std::string nom);
@@ -29,4 +27,4 @@ private:
     std::vector<std::unique_ptr<ICommande>> commandes_;
 };
 
-} // namespace polyinfusion
+}

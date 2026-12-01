@@ -16,7 +16,6 @@ ControleurPolyInfusion::ControleurPolyInfusion(const IFabriqueComposants& fabriq
       catalogueProfils_(CatalogueProfils::creerParDefaut()),
       preparateur_(machine_)
 {
-    // Destinataires par défaut : l’écran et les notifications à distance.
     machine_.getReserves().attacher(alerteEcran_);
     machine_.getReserves().attacher(notificationDistante_);
 }
@@ -76,7 +75,6 @@ void ControleurPolyInfusion::remplirThe(TypeThe type, double quantite)
 
 void ControleurPolyInfusion::activerNotificationsDistantes(bool actives)
 {
-    // Les alertes antérieures ne sont pas retransmises à la réactivation.
     if (actives) {
         machine_.getReserves().attacher(notificationDistante_);
         std::cout << "Notifications à distance activées.\n";
@@ -118,4 +116,4 @@ void ControleurPolyInfusion::retablir()
     std::cout << (historique_.retablir() ? "Opération rétablie.\n" : "Erreur : aucune opération à rétablir.\n");
 }
 
-} // namespace polyinfusion
+}

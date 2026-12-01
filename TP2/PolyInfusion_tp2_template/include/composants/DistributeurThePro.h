@@ -6,7 +6,6 @@ namespace polyinfusion {
 
 class Reserves;
 
-// Distributeur de thé du modèle Pro : utilise la quantité exacte prévue par le profil.
 class DistributeurThePro : public IDistributeurThe {
 public:
     explicit DistributeurThePro(Reserves& reserves);
@@ -21,4 +20,4 @@ private:
     Reserves& reserves_;
 };
 
-} // namespace polyinfusion
+}

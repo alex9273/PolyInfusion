@@ -22,4 +22,4 @@ std::optional<TypeThe> theDepuisNom(const std::string& nom)
     return std::nullopt;
 }
 
-} // namespace polyinfusion
+}

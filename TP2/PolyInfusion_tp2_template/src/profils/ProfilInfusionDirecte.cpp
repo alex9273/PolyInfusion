@@ -36,4 +36,4 @@ void ProfilInfusionDirecte::preparerPortion(Machine& machine) const
     eau.servir(volumeEau_);
 }
 
-} // namespace polyinfusion
+}

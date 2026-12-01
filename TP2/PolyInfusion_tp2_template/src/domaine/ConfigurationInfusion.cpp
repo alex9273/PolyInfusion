@@ -7,4 +7,4 @@ void ConfigurationInfusion::setTheSelectionne(std::optional<TypeThe> type) { the
 int ConfigurationInfusion::getPortions() const { return portions_; }
 void ConfigurationInfusion::setPortions(int nombre) { portions_ = nombre; }
 
-} // namespace polyinfusion
+}

@@ -17,7 +17,7 @@ CatalogueRoutines FabriqueRoutinesPredefinies::construire(ConfigurationInfusion&
     duo->ajouter(std::make_unique<CommandePortions>(configuration, 2));
 
     auto matin = std::make_unique<Routine>("matin");
-    matin->ajouter(duo->cloner()); // sous-routine duo, et non ses commandes recopiées
+    matin->ajouter(duo->cloner());
     matin->ajouter(std::make_unique<CommandeSelection>(configuration, TypeThe::OOLONG));
 
     CatalogueRoutines catalogue;
@@ -27,4 +27,4 @@ CatalogueRoutines FabriqueRoutinesPredefinies::construire(ConfigurationInfusion&
     return catalogue;
 }
 
-} // namespace polyinfusion
+}

@@ -49,4 +49,4 @@ std::unique_ptr<IIterateurCommandes> CommandeSelection::creerIterateur() const
     return std::make_unique<IterateurCommandesElementaires>(std::vector<const ICommande*>{this});
 }
 
-} // namespace polyinfusion
+}

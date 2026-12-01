@@ -4,7 +4,6 @@
 
 namespace polyinfusion {
 
-// Fabrique concrète : crée uniquement des composants du modèle Compact.
 class FabriqueCompact : public IFabriqueComposants {
 public:
     std::string getNomModele() const override;
@@ -13,4 +12,4 @@ public:
     std::unique_ptr<IDistributeurEau> creerDistributeurEau(Reserves& reserves) const override;
 };
 
-} // namespace polyinfusion
+}

@@ -31,4 +31,4 @@ void DistributeurEauCompact::servir(double volume)
     std::cout << "Service : " << formaterNombre(volume) << " mL.\n";
 }
 
-} // namespace polyinfusion
+}

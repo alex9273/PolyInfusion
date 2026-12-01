@@ -13,4 +13,4 @@ void SystemeChauffageCompact::chauffer(double temperatureCible, const std::strin
               << formaterNombre(duree) << " secondes simulées.\n";
 }
 
-} // namespace polyinfusion
+}

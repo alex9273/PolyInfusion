@@ -6,7 +6,6 @@ namespace polyinfusion {
 
 class Reserves;
 
-// Distributeur d’eau du modèle Compact : utilise 20 % d’eau en plus à cause des pertes.
 class DistributeurEauCompact : public IDistributeurEau {
 public:
     explicit DistributeurEauCompact(Reserves& reserves);
@@ -21,4 +20,4 @@ private:
     Reserves& reserves_;
 };
 
-} // namespace polyinfusion
+}

@@ -6,7 +6,6 @@
 
 namespace polyinfusion {
 
-// Quantités d’eau (mL) et de thé (g) nécessaires à une préparation.
 class BesoinsReserves {
 public:
     void ajouterEau(double quantite);
@@ -22,4 +21,4 @@ private:
     std::map<TypeThe, double> thes_;
 };
 
-} // namespace polyinfusion
+}

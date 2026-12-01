@@ -11,7 +11,6 @@ namespace polyinfusion {
 
 class Reserves;
 
-// Fabrique abstraite : crée une famille cohérente de composants pour un modèle.
 class IFabriqueComposants {
 public:
     virtual ~IFabriqueComposants() = default;
@@ -22,4 +21,4 @@ public:
     virtual std::unique_ptr<IDistributeurEau> creerDistributeurEau(Reserves& reserves) const = 0;
 };
 
-} // namespace polyinfusion
+}

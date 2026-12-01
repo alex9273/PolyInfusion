@@ -31,4 +31,4 @@ void DistributeurThePro::infuser(double duree)
     std::cout << "Infusion : " << formaterNombre(duree) << " secondes simulées.\n";
 }
 
-} // namespace polyinfusion
+}

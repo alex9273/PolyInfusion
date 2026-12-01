@@ -11,7 +11,6 @@
 
 namespace polyinfusion {
 
-// Machine dont tous les composants proviennent de la même fabrique (même modèle).
 class Machine {
 public:
     explicit Machine(const IFabriqueComposants& fabrique);
@@ -34,4 +33,4 @@ private:
     std::unique_ptr<IDistributeurEau> distributeurEau_;
 };
 
-} // namespace polyinfusion
+}

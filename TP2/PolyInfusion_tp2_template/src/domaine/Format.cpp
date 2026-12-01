@@ -32,4 +32,4 @@ std::string formaterNombre(double valeur)
     return texte;
 }
 
-} // namespace polyinfusion
+}

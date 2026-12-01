@@ -6,7 +6,6 @@ namespace polyinfusion {
 
 class ConfigurationInfusion;
 
-// Commande élémentaire : régler le nombre de portions.
 class CommandePortions : public ICommande {
 public:
     CommandePortions(ConfigurationInfusion& configuration, int nouvellesPortions);
@@ -19,7 +18,6 @@ public:
     std::unique_ptr<IIterateurCommandes> creerIterateur() const override;
 
 private:
-    // Mémorise le réglage courant pour l’annulation, puis applique le nouveau.
     void appliquer();
 
     ConfigurationInfusion& configuration_;
@@ -27,4 +25,4 @@ private:
     int anciennesPortions_ = 1;
 };
 
-} // namespace polyinfusion
+}

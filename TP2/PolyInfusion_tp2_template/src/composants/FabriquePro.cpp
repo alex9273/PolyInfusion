@@ -26,4 +26,4 @@ std::unique_ptr<IDistributeurEau> FabriquePro::creerDistributeurEau(Reserves& re
     return std::make_unique<DistributeurEauPro>(reserves);
 }
 
-} // namespace polyinfusion
+}

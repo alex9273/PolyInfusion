@@ -6,7 +6,6 @@ namespace polyinfusion {
 
 class Reserves;
 
-// Distributeur de thé du modèle Compact : utilise 10 % de feuilles en plus à cause des pertes.
 class DistributeurTheCompact : public IDistributeurThe {
 public:
     explicit DistributeurTheCompact(Reserves& reserves);
@@ -21,4 +20,4 @@ private:
     Reserves& reserves_;
 };
 
-} // namespace polyinfusion
+}

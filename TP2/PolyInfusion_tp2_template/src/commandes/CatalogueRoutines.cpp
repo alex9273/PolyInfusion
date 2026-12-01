@@ -22,4 +22,4 @@ std::unique_ptr<IIterateurCommandes> CatalogueRoutines::creerIterateur(const std
     return modeles_.at(nom)->creerIterateur();
 }
 
-} // namespace polyinfusion
+}

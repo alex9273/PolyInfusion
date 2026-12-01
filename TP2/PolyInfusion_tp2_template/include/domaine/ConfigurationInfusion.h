@@ -6,7 +6,6 @@
 
 namespace polyinfusion {
 
-// Réglages modifiables par les commandes : thé sélectionné et nombre de portions.
 class ConfigurationInfusion {
 public:
     std::optional<TypeThe> getTheSelectionne() const;
@@ -19,4 +18,4 @@ private:
     int portions_ = 1;
 };
 
-} // namespace polyinfusion
+}

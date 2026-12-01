@@ -15,7 +15,7 @@ std::string ressourceThe(TypeThe type)
     return "de thé " + nomThe(type);
 }
 
-} // namespace
+}
 
 Reserves::Reserves(double eauInitiale, double theInitial, double seuilEau, double seuilThe)
     : eau_(eauInitiale), seuilEau_(seuilEau), seuilThe_(seuilThe)
@@ -95,7 +95,6 @@ void Reserves::notifier(const EvenementReserve& evenement) const
 void Reserves::signalerFranchissement(const std::string& ressource, const std::string& unite,
                                       double avant, double apres, double seuil) const
 {
-    // Seuls les franchissements notifient : rester sous le seuil ne déclenche rien.
     const bool etaitFaible = avant < seuil;
     const bool estFaible = apres < seuil;
     if (etaitFaible != estFaible) {
@@ -103,4 +102,4 @@ void Reserves::signalerFranchissement(const std::string& ressource, const std::s
     }
 }
 
-} // namespace polyinfusion
+}

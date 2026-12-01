@@ -22,4 +22,4 @@ std::string EvenementReserve::decrire() const
         + formaterNombre(quantite_) + " " + unite_ + ".";
 }
 
-} // namespace polyinfusion
+}
