@@ -8,13 +8,16 @@ namespace console {
 // Elle ne constitue pas une implémentation du patron Commande.
 enum class TypeInstruction {
     Vide, Selection, Infuser, Reserves, RemplirEau, RemplirThe,
-    Notifications, Aide, Quitter, Invalide
+    Notifications, Portions, Configuration, Routine, Apercu, Annuler, Retablir,
+    Aide, Quitter, Invalide
 };
 
 struct Instruction {
     TypeInstruction type = TypeInstruction::Vide;
     std::string the;
     double quantite = 0.0;
+    int portions = 0;
+    std::string nom; // nom de routine
     bool notificationsActives = false;
     std::string erreur;
 };

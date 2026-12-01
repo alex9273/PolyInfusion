@@ -33,6 +33,15 @@ bool lireQuantite(const std::string& texte, double& quantite)
     return entree.eof() && std::isfinite(quantite) && quantite > 0.0;
 }
 
+bool lirePortions(const std::string& texte, int& portions)
+{
+    if (texte.empty() || texte.size() > 9 || texte.find_first_not_of("0123456789") != std::string::npos) {
+        return false;
+    }
+    portions = std::stoi(texte);
+    return portions > 0;
+}
+
 } // namespace
 
 namespace console {
@@ -70,12 +79,30 @@ Instruction analyser(const std::string& ligne)
         }
         resultat.type = TypeInstruction::Notifications;
         resultat.notificationsActives = mots[1] == "activer";
-    } else if (nom == "infuser" || nom == "reserves" || nom == "h" || nom == "q") {
+    } else if (nom == "portions") {
+        if (mots.size() != 2) {
+            return invalide("Utilisation : portions <nombre>.");
+        }
+        if (!lirePortions(mots[1], resultat.portions)) {
+            return invalide("le nombre de portions doit être un entier strictement positif.");
+        }
+        resultat.type = TypeInstruction::Portions;
+    } else if (nom == "routine" || nom == "apercu") {
+        if (mots.size() != 2) {
+            return invalide("Utilisation : " + nom + " <nom>.");
+        }
+        resultat.type = nom == "routine" ? TypeInstruction::Routine : TypeInstruction::Apercu;
+        resultat.nom = mots[1];
+    } else if (nom == "infuser" || nom == "reserves" || nom == "configuration" || nom == "undo"
+               || nom == "redo" || nom == "h" || nom == "q") {
         if (mots.size() != 1) {
             return invalide("Cette instruction ne prend aucun argument.");
         }
         if (nom == "infuser") resultat.type = TypeInstruction::Infuser;
         else if (nom == "reserves") resultat.type = TypeInstruction::Reserves;
+        else if (nom == "configuration") resultat.type = TypeInstruction::Configuration;
+        else if (nom == "undo") resultat.type = TypeInstruction::Annuler;
+        else if (nom == "redo") resultat.type = TypeInstruction::Retablir;
         else if (nom == "h") resultat.type = TypeInstruction::Aide;
         else resultat.type = TypeInstruction::Quitter;
     } else {
@@ -88,11 +115,17 @@ void afficherAide()
 {
     std::cout
         << "selection <vert|noir|oolong> : sélectionner le thé à préparer.\n"
-        << "infuser : préparer une portion du thé sélectionné.\n"
+        << "portions <nombre> : régler le nombre de portions à préparer.\n"
+        << "configuration : afficher le thé sélectionné et le nombre de portions.\n"
+        << "infuser : préparer le nombre de portions configuré du thé sélectionné.\n"
         << "reserves : afficher les réserves d’eau et de thé.\n"
         << "remplir eau <quantite> : ajouter de l’eau, en millilitres.\n"
         << "remplir <vert|noir|oolong> <quantite> : ajouter du thé, en grammes.\n"
         << "notifications <activer|désactiver> : gérer les notifications à distance.\n"
+        << "routine <solo|duo|matin> : appliquer une routine prédéfinie.\n"
+        << "apercu <solo|duo|matin> : afficher les changements d’une routine sans l’appliquer.\n"
+        << "undo : annuler la dernière opération (selection, portions ou routine).\n"
+        << "redo : rétablir la dernière opération annulée.\n"
         << "h : afficher cette aide.\n"
         << "q : quitter l’application.\n";
 }
